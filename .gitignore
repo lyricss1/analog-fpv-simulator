@@ -1,0 +1,12 @@
+build/
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.cf32
+*.ppm
+*.png
+*.mp4
+.vs/
+CMakeUserPresets.json
