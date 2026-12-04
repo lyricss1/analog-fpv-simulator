@@ -6,7 +6,7 @@ build/
 *.a
 *.cf32
 *.ppm
-*.png
 *.mp4
+!screenshots/*.png
 .vs/
 CMakeUserPresets.json
